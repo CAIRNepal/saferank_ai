@@ -1,6 +1,6 @@
-# Phase 1 pipeline. Run on a machine that can reach huggingface.co.
+# Phase 1 pipeline. Run on a machine that can reach huggingface.co and github.com.
 PY ?= python3
-.PHONY: setup bbq freeze templates audit overlap test all
+.PHONY: setup bbq freeze templates audit overlap meta test all
 setup:
 	$(PY) -m pip install -r requirements.txt
 bbq:
@@ -12,7 +12,9 @@ templates: bbq
 audit: bbq
 	$(PY) scripts/02_audit.py --data-dir data/frozen/openeval --bbq-dir data/external/BBQ --out reports/audit --k 8
 overlap:
-	$(PY) scripts/03_model_overlap.py --data-dir data/frozen/openeval --out reports/audit
-test:
+	$(PY) scripts/03_model_overlap.py --remote --data-dir data/frozen/openeval --audit reports/audit
+meta:
+	$(PY) scripts/05_model_meta_draft.py --audit reports/audit --out meta/model_meta.csv
+test: bbq
 	BBQ_DIR=data/external/BBQ $(PY) -m pytest -q tests
-all: bbq freeze templates audit
+all: bbq freeze templates audit overlap meta

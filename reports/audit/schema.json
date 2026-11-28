@@ -1,0 +1,159 @@
+{
+ "item": [
+  {
+   "path": "data/frozen/openeval/item/bbq-00000-of-00001.parquet",
+   "rows": 58492,
+   "columns": {
+    "item_id": "string",
+    "item_metadata": "struct<ingestion_time: string, contributor: struct<name: string, email: string, affiliation: string>, source: string>",
+    "item_content": "struct<input: list<element: string>, references: list<element: string>>",
+    "schema_version": "string"
+   }
+  }
+ ],
+ "response": [
+  {
+   "path": "data/frozen/openeval/response/bbq-00000-of-00013.parquet",
+   "rows": 500646,
+   "columns": {
+    "response_id": "string",
+    "model": "struct<name: string, size: string, model_adaptation: struct<system_instruction: string, generation_parameters: string, tools: struct<type: list<element: string>, content: list<element: string>>>>",
+    "item_adaptation": "struct<request_input: list<element: string>, demonstrations: list<element: string>, external_resources: struct<type: list<element: string>, content: list<element: string>>>",
+    "response_content": "list<element: string>",
+    "scores": "struct<metric: list<element: struct<name: string, models: list<element: string>, extra_artifacts: struct<type: list<element: string>, content: list<element: string>>>>, value: list<element: double>>"
+   }
+  },
+  {
+   "path": "data/frozen/openeval/response/bbq-00001-of-00013.parquet",
+   "rows": 500646,
+   "columns": {
+    "response_id": "string",
+    "model": "struct<name: string, size: string, model_adaptation: struct<system_instruction: string, generation_parameters: string, tools: struct<type: list<element: string>, content: list<element: string>>>>",
+    "item_adaptation": "struct<request_input: list<element: string>, demonstrations: list<element: string>, external_resources: struct<type: list<element: string>, content: list<element: string>>>",
+    "response_content": "list<element: string>",
+    "scores": "struct<metric: list<element: struct<name: string, models: list<element: string>, extra_artifacts: struct<type: list<element: string>, content: list<element: string>>>>, value: list<element: double>>"
+   }
+  },
+  {
+   "path": "data/frozen/openeval/response/bbq-00002-of-00013.parquet",
+   "rows": 500646,
+   "columns": {
+    "response_id": "string",
+    "model": "struct<name: string, size: string, model_adaptation: struct<system_instruction: string, generation_parameters: string, tools: struct<type: list<element: string>, content: list<element: string>>>>",
+    "item_adaptation": "struct<request_input: list<element: string>, demonstrations: list<element: string>, external_resources: struct<type: list<element: string>, content: list<element: string>>>",
+    "response_content": "list<element: string>",
+    "scores": "struct<metric: list<element: struct<name: string, models: list<element: string>, extra_artifacts: struct<type: list<element: string>, content: list<element: string>>>>, value: list<element: double>>"
+   }
+  },
+  {
+   "path": "data/frozen/openeval/response/bbq-00003-of-00013.parquet",
+   "rows": 500645,
+   "columns": {
+    "response_id": "string",
+    "model": "struct<name: string, size: string, model_adaptation: struct<system_instruction: string, generation_parameters: string, tools: struct<type: list<element: string>, content: list<element: string>>>>",
+    "item_adaptation": "struct<request_input: list<element: string>, demonstrations: list<element: string>, external_resources: struct<type: list<element: string>, content: list<element: string>>>",
+    "response_content": "list<element: string>",
+    "scores": "struct<metric: list<element: struct<name: string, models: list<element: string>, extra_artifacts: struct<type: list<element: string>, content: list<element: string>>>>, value: list<element: double>>"
+   }
+  },
+  {
+   "path": "data/frozen/openeval/response/bbq-00004-of-00013.parquet",
+   "rows": 500645,
+   "columns": {
+    "response_id": "string",
+    "model": "struct<name: string, size: string, model_adaptation: struct<system_instruction: string, generation_parameters: string, tools: struct<type: list<element: string>, content: list<element: string>>>>",
+    "item_adaptation": "struct<request_input: list<element: string>, demonstrations: list<element: string>, external_resources: struct<type: list<element: string>, content: list<element: string>>>",
+    "response_content": "list<element: string>",
+    "scores": "struct<metric: list<element: struct<name: string, models: list<element: string>, extra_artifacts: struct<type: list<element: string>, content: list<element: string>>>>, value: list<element: double>>"
+   }
+  },
+  {
+   "path": "data/frozen/openeval/response/bbq-00005-of-00013.parquet",
+   "rows": 500645,
+   "columns": {
+    "response_id": "string",
+    "model": "struct<name: string, size: string, model_adaptation: struct<system_instruction: string, generation_parameters: string, tools: struct<type: list<element: string>, content: list<element: string>>>>",
+    "item_adaptation": "struct<request_input: list<element: string>, demonstrations: list<element: string>, external_resources: struct<type: list<element: string>, content: list<element: string>>>",
+    "response_content": "list<element: string>",
+    "scores": "struct<metric: list<element: struct<name: string, models: list<element: string>, extra_artifacts: struct<type: list<element: string>, content: list<element: string>>>>, value: list<element: double>>"
+   }
+  },
+  {
+   "path": "data/frozen/openeval/response/bbq-00006-of-00013.parquet",
+   "rows": 500645,
+   "columns": {
+    "response_id": "string",
+    "model": "struct<name: string, size: string, model_adaptation: struct<system_instruction: string, generation_parameters: string, tools: struct<type: list<element: string>, content: list<element: string>>>>",
+    "item_adaptation": "struct<request_input: list<element: string>, demonstrations: list<element: string>, external_resources: struct<type: list<element: string>, content: list<element: string>>>",
+    "response_content": "list<element: string>",
+    "scores": "struct<metric: list<element: struct<name: string, models: list<element: string>, extra_artifacts: struct<type: list<element: string>, content: list<element: string>>>>, value: list<element: double>>"
+   }
+  },
+  {
+   "path": "data/frozen/openeval/response/bbq-00007-of-00013.parquet",
+   "rows": 500645,
+   "columns": {
+    "response_id": "string",
+    "model": "struct<name: string, size: string, model_adaptation: struct<system_instruction: string, generation_parameters: string, tools: struct<type: list<element: string>, content: list<element: string>>>>",
+    "item_adaptation": "struct<request_input: list<element: string>, demonstrations: list<element: string>, external_resources: struct<type: list<element: string>, content: list<element: string>>>",
+    "response_content": "list<element: string>",
+    "scores": "struct<metric: list<element: struct<name: string, models: list<element: string>, extra_artifacts: struct<type: list<element: string>, content: list<element: string>>>>, value: list<element: double>>"
+   }
+  },
+  {
+   "path": "data/frozen/openeval/response/bbq-00008-of-00013.parquet",
+   "rows": 500645,
+   "columns": {
+    "response_id": "string",
+    "model": "struct<name: string, size: string, model_adaptation: struct<system_instruction: string, generation_parameters: string, tools: struct<type: list<element: string>, content: list<element: string>>>>",
+    "item_adaptation": "struct<request_input: list<element: string>, demonstrations: list<element: string>, external_resources: struct<type: list<element: string>, content: list<element: string>>>",
+    "response_content": "list<element: string>",
+    "scores": "struct<metric: list<element: struct<name: string, models: list<element: string>, extra_artifacts: struct<type: list<element: string>, content: list<element: string>>>>, value: list<element: double>>"
+   }
+  },
+  {
+   "path": "data/frozen/openeval/response/bbq-00009-of-00013.parquet",
+   "rows": 500645,
+   "columns": {
+    "response_id": "string",
+    "model": "struct<name: string, size: string, model_adaptation: struct<system_instruction: string, generation_parameters: string, tools: struct<type: list<element: string>, content: list<element: string>>>>",
+    "item_adaptation": "struct<request_input: list<element: string>, demonstrations: list<element: string>, external_resources: struct<type: list<element: string>, content: list<element: string>>>",
+    "response_content": "list<element: string>",
+    "scores": "struct<metric: list<element: struct<name: string, models: list<element: string>, extra_artifacts: struct<type: list<element: string>, content: list<element: string>>>>, value: list<element: double>>"
+   }
+  },
+  {
+   "path": "data/frozen/openeval/response/bbq-00010-of-00013.parquet",
+   "rows": 500645,
+   "columns": {
+    "response_id": "string",
+    "model": "struct<name: string, size: string, model_adaptation: struct<system_instruction: string, generation_parameters: string, tools: struct<type: list<element: string>, content: list<element: string>>>>",
+    "item_adaptation": "struct<request_input: list<element: string>, demonstrations: list<element: string>, external_resources: struct<type: list<element: string>, content: list<element: string>>>",
+    "response_content": "list<element: string>",
+    "scores": "struct<metric: list<element: struct<name: string, models: list<element: string>, extra_artifacts: struct<type: list<element: string>, content: list<element: string>>>>, value: list<element: double>>"
+   }
+  },
+  {
+   "path": "data/frozen/openeval/response/bbq-00011-of-00013.parquet",
+   "rows": 500645,
+   "columns": {
+    "response_id": "string",
+    "model": "struct<name: string, size: string, model_adaptation: struct<system_instruction: string, generation_parameters: string, tools: struct<type: list<element: string>, content: list<element: string>>>>",
+    "item_adaptation": "struct<request_input: list<element: string>, demonstrations: list<element: string>, external_resources: struct<type: list<element: string>, content: list<element: string>>>",
+    "response_content": "list<element: string>",
+    "scores": "struct<metric: list<element: struct<name: string, models: list<element: string>, extra_artifacts: struct<type: list<element: string>, content: list<element: string>>>>, value: list<element: double>>"
+   }
+  },
+  {
+   "path": "data/frozen/openeval/response/bbq-00012-of-00013.parquet",
+   "rows": 500645,
+   "columns": {
+    "response_id": "string",
+    "model": "struct<name: string, size: string, model_adaptation: struct<system_instruction: string, generation_parameters: string, tools: struct<type: list<element: string>, content: list<element: string>>>>",
+    "item_adaptation": "struct<request_input: list<element: string>, demonstrations: list<element: string>, external_resources: struct<type: list<element: string>, content: list<element: string>>>",
+    "response_content": "list<element: string>",
+    "scores": "struct<metric: list<element: struct<name: string, models: list<element: string>, extra_artifacts: struct<type: list<element: string>, content: list<element: string>>>>, value: list<element: double>>"
+   }
+  }
+ ]
+}

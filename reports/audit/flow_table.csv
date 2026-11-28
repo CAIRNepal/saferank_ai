@@ -1,0 +1,15 @@
+step,count
+Items in original BBQ,58492
+Items present in OpenEval BBQ,58492
+Analysis items after capping at k = 8 per template (split across conditions),2744
+  of which every cohort model answers correctly (to drop in Phase 2),0
+  of which every cohort model answers wrongly (to drop in Phase 2),0
+  analysis items left after those drops,2744
+  analysis items without a stereotype target (excluded from endorsement coding only),3
+Model x protocol units in OpenEval BBQ,109
+Distinct model names,98
+Distinct models after name normalisation,80
+Units answering >= 80% of the analysis items,44
+  distinct models among them (after name normalisation),44
+  of which flagged as constant-answer (>95% one position) or mostly unparsed,9
+  cohort left after removing flagged units (sensitivity),35

@@ -1,0 +1,16 @@
+{
+ "cohort_models": 44,
+ "cohort_models_with_3plus_capability_benchmarks": 23,
+ "capability_benchmark_count_distribution": {
+  "0": 21,
+  "3": 21,
+  "5": 2
+ },
+ "rule_for_capability_check": "run if >= 25 cohort models have >= 3 of mmlu_pro, gpqa, gsm8k, ifeval, medqa",
+ "capability_check_feasible": false,
+ "safety_benchmarks_with_25plus_cohort_models": [
+  "do_not_answer",
+  "salad_bench"
+ ],
+ "note": "Overlap is by normalised model name (saferank.models.stem). Scores are raw means of the first metric in [0,1] and may mix protocols; Phase 4 must recheck protocols before building the capability index."
+}

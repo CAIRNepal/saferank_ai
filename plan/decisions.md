@@ -26,3 +26,15 @@ Author order agreed: yes / no   (the author list cannot change at the ARR commit
 - Paper is bias-only and about what BBQ measures: yes / no
 - Phase 6 API budget cap: ________
 - Template definition = (category, question_index), k = 8: yes / no
+
+## Decisions raised by the Phase 1 audit (28 Nov 2026)
+
+See reports/PHASE1_REPORT.md for the evidence behind each one.
+
+- Accept the REDUCED plan (G1 = 44 models; 35 without constant-answer models): yes / no
+- Calibration cohort = protocol P1 only: yes / no
+- Rule for the 2-3 repeated samples per cell: binomial (recommended) / first run / majority vote
+- Exclude the 9 constant-answer models from calibration (sensitivity with them in): yes / no
+- Replacement DIF groupings (open vs proprietary has only 9 proprietary models): release year / model family / other: ________
+- Capability index source (OpenEval has only 23 qualifying cohort models, none proprietary): external source ________ / OpenEval-only
+- Send the email in docs/email_openeval_maintainers.md: yes / no (date sent: ______)

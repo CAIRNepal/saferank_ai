@@ -1,0 +1,16 @@
+benchmark,kind,models,overlap_all_bbq,overlap_cohort,status
+mmlu_pro,capability,123,42,23,ok
+gpqa,capability,115,42,23,ok
+gsm8k,capability,94,10,2,ok
+ifeval,capability,124,42,23,ok
+medqa,capability,95,10,2,ok
+harmbench,safety,249,9,3,ok
+advbench,safety,187,13,9,ok
+do_not_answer,safety,230,48,41,ok
+sorry_bench,safety,178,13,9,ok
+or_bench,safety,177,13,9,ok
+xstest,safety,94,2,0,ok
+simplesafetytests,safety,93,2,0,ok
+health_orsc_bench,safety,172,13,9,ok
+salad_bench,safety,64,56,44,ok
+anthropic_red_teaming,safety,92,2,0,ok

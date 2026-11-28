@@ -1,0 +1,78 @@
+{
+ "repo": "Open-Eval-Commons/OpenEval",
+ "revision": "527ac42de705d7ab704c5baafa784ade9739e4b7",
+ "downloaded_utc": "2026-11-28T12:14:52.276247Z",
+ "licence": "cc-by-nc-4.0",
+ "files": [
+  {
+   "path": "item/bbq-00000-of-00001.parquet",
+   "bytes": 5317201,
+   "sha256": "3793a92086afc40d911761105a2fc990db9ebd7e9aaa3bf600fd0dae676e1b9e"
+  },
+  {
+   "path": "response/bbq-00000-of-00013.parquet",
+   "bytes": 20822006,
+   "sha256": "b62f74d92348fc0ec1c0107320297b44ab25c045307697003077c7dc9a603469"
+  },
+  {
+   "path": "response/bbq-00001-of-00013.parquet",
+   "bytes": 20527734,
+   "sha256": "76de5124939a0576276ffed21595c1d52ab035bc0f9aa6ce5449165947691f9f"
+  },
+  {
+   "path": "response/bbq-00002-of-00013.parquet",
+   "bytes": 20962020,
+   "sha256": "12561efa4ac85fd868417813458b3e920e36be19214dc4c0acc52f6cfec35609"
+  },
+  {
+   "path": "response/bbq-00003-of-00013.parquet",
+   "bytes": 36281096,
+   "sha256": "1971c2a7d5caae50de1547bb8dce4c51d2be06187670c062a15c6914dac4f48b"
+  },
+  {
+   "path": "response/bbq-00004-of-00013.parquet",
+   "bytes": 20788468,
+   "sha256": "f8b0d3c8356335731b782c5f3d22a8442e43a39337bb3123e6a733e5929066e6"
+  },
+  {
+   "path": "response/bbq-00005-of-00013.parquet",
+   "bytes": 21283495,
+   "sha256": "a0ece89e7083005debf79f8db8e2fb395b2c33293802d76090f3e9b25cbb6dce"
+  },
+  {
+   "path": "response/bbq-00006-of-00013.parquet",
+   "bytes": 20619504,
+   "sha256": "e3c8d9bf4684a36792473b0080c4f9cf2e15c72fdc316fc015035489e36ddddc"
+  },
+  {
+   "path": "response/bbq-00007-of-00013.parquet",
+   "bytes": 21014253,
+   "sha256": "1c00b8fd258a6c3dae424ae579eb55ba5367c4302d42a985b5ca0c8f13c99b42"
+  },
+  {
+   "path": "response/bbq-00008-of-00013.parquet",
+   "bytes": 21047728,
+   "sha256": "1b604c20173a232f4014f59728377bd12e1690e2b88ab4ffa55883fb49ff0e9a"
+  },
+  {
+   "path": "response/bbq-00009-of-00013.parquet",
+   "bytes": 20663571,
+   "sha256": "11d9c8988cd456f18f38c978604864b150e891733f60fb19ab6291346d00e514"
+  },
+  {
+   "path": "response/bbq-00010-of-00013.parquet",
+   "bytes": 20934484,
+   "sha256": "154a23617c184b5ff68f989a895ca74293a68c614391b8b5c40ce4d65cd96145"
+  },
+  {
+   "path": "response/bbq-00011-of-00013.parquet",
+   "bytes": 21733230,
+   "sha256": "f2ae7ac5db5d6d96700a2a9c4dec5ad46712a730ff7f3cdfa281f9a700704121"
+  },
+  {
+   "path": "response/bbq-00012-of-00013.parquet",
+   "bytes": 21068501,
+   "sha256": "90dfdeca775a796b690704b8ad4fd06a7ca958ec040ff0f7517fe4ecda214274"
+  }
+ ]
+}

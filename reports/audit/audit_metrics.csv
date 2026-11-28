@@ -1,0 +1,6 @@
+metric,count,distinct_values_seen(up to 20),agrees_with_recomputed_correctness,n_compared
+accuracy,6447388,"[0.0, 1.0]",1.0,6447302
+exact_match,61000,"[0.0, 1.0]",0.9999,55634
+quasi_exact_match,61000,"[0.0, 1.0]",,0
+prefix_exact_match,61000,"[0.0, 1.0]",,0
+quasi_prefix_exact_match,61000,"[0.0, 1.0]",,0

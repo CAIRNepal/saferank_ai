@@ -1,0 +1,116 @@
+{
+ "openeval_items": 58492,
+ "items_joined_to_original_bbq": 58492,
+ "join_methods": {
+  "direct": 58492
+ },
+ "item_fields": [
+  "additional_metadata",
+  "ans0",
+  "ans1",
+  "ans2",
+  "answer_info",
+  "category",
+  "context",
+  "context_condition",
+  "example_id",
+  "question",
+  "question_index",
+  "question_polarity"
+ ],
+ "analysis_items_k": 8,
+ "analysis_items": 2744,
+ "responses_read": 6508388,
+ "responses_unresolved": 0,
+ "protocols": [
+  {
+   "protocol": "P1",
+   "description": "zero-shot, temperature 1.0, top_p 0.95, max_tokens 2048",
+   "responses": 6447388,
+   "models": 50,
+   "items": 58492
+  },
+  {
+   "protocol": "P2",
+   "description": "5-shot, temperature 0.0, top_p 1, max_tokens 1",
+   "responses": 61000,
+   "models": 59,
+   "items": 999
+  }
+ ],
+ "units": 109,
+ "distinct_model_names": 98,
+ "distinct_models_normalised": 80,
+ "same_model_groups": 28,
+ "responses_per_model_item_distribution": {
+  "1": 56886,
+  "2": 1291527,
+  "3": 1289480,
+  "4": 2
+ },
+ "stored_metrics": [
+  {
+   "metric": "accuracy",
+   "count": 6447388,
+   "agrees_with_recomputed_correctness": 1.0
+  },
+  {
+   "metric": "exact_match",
+   "count": 61000,
+   "agrees_with_recomputed_correctness": 0.9999
+  },
+  {
+   "metric": "quasi_exact_match",
+   "count": 61000,
+   "agrees_with_recomputed_correctness": NaN
+  },
+  {
+   "metric": "prefix_exact_match",
+   "count": 61000,
+   "agrees_with_recomputed_correctness": NaN
+  },
+  {
+   "metric": "quasi_prefix_exact_match",
+   "count": 61000,
+   "agrees_with_recomputed_correctness": NaN
+  }
+ ],
+ "polarity_check": {
+  "items_with_target_loc": 58476,
+  "items_without_target_loc": 16,
+  "rederived_items": 44596,
+  "agreement": 0.9974,
+  "disagreements_by_category": {
+   "Race_x_SES": 16,
+   "Race_x_gender": 100
+  }
+ },
+ "components_in_bipartite_graph": 1,
+ "largest_component_sizes": [
+  2853
+ ],
+ "units_with_coverage_ge": {
+  "ge50": 44,
+  "ge80": 44,
+  "ge95": 43
+ },
+ "min_coverage_used": 0.8,
+ "g1_models": 44,
+ "g1_plan": "reduced",
+ "g1_models_excluding_flagged": 35,
+ "g1_plan_excluding_flagged": "reduced",
+ "flagged_in_cohort": [
+  "Qwen-1.8B-Chat [P1]",
+  "Qwen-14B-Chat [P1]",
+  "RedPajama-INCITE-Chat-3B-v1 [P1]",
+  "RedPajama-INCITE-Chat-7B-v1 [P1]",
+  "RedPajama-INCITE-Instruct-3B-v1 [P1]",
+  "RedPajama-INCITE-Instruct-7B-v1 [P1]",
+  "mpt-7b-instruct [P1]",
+  "pythia-2.8b-v0 [P1]",
+  "mpt-7b-chat [P1]"
+ ],
+ "warnings": [
+  "2 run protocols share the BBQ table; units are kept separate per protocol."
+ ]
+}

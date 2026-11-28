@@ -52,6 +52,18 @@ def col(rec: dict, path: str, default: Any = None) -> Any:
                 else:
                     return default
             return cur
+    # flat layout: the parent itself is absent but its dotted children exist -> rebuild it
+    pre = path + "."
+    kids = {k[len(pre):]: v for k, v in rec.items() if k.startswith(pre)}
+    if kids:
+        out: dict = {}
+        for k, v in kids.items():
+            cur = out
+            ps = k.split(".")
+            for p in ps[:-1]:
+                cur = cur.setdefault(p, {})
+            cur[ps[-1]] = v
+        return out
     return default
 
 
