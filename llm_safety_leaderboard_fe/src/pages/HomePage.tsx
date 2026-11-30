@@ -12,8 +12,13 @@ export function HomePage() {
         SafeRank AI is an early-stage research project by CAIR-Nepal on the evaluation of large language models.
         We’ll share more once our work is ready.
       </p>
-      <a className="button button-primary" href="https://cair-nepal.org" target="_blank" rel="noopener noreferrer">
-        Contact CAIR-Nepal ↗
+      <a
+        className="button button-primary"
+        href="https://www.cair-nepal.org/research/projects/saferank-reliable-and-robust-evaluation-of-large-language-models/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Learn more about the project ↗
       </a>
     </section>
   )
