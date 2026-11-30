@@ -1423,3 +1423,66 @@ kbd {
   margin-bottom: var(--space-1);
   font-size: 0.85rem;
 }
+
+/* ── Holding page (work in progress) ─────────── */
+
+.holding {
+  min-height: calc(100vh - var(--header-height) - 220px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-block: var(--space-5);
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.wip-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-xs);
+}
+
+.wip-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--warning);
+  box-shadow: 0 0 0 3px var(--warning-bg);
+  animation: wipPulse 2s ease-in-out infinite;
+}
+
+@keyframes wipPulse { 50% { opacity: 0.45; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .wip-dot { animation: none; }
+}
+
+.holding-title {
+  margin: 22px 0 18px;
+  font-size: clamp(2rem, 5.2vw, 3.2rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.holding-accent { color: var(--accent); }
+
+.holding-sub {
+  margin: 0 0 30px;
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 560px;
+  text-wrap: pretty;
+}

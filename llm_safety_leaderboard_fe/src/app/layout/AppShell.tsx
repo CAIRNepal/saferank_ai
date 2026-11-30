@@ -1,16 +1,7 @@
-import { NavLink, useLocation } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import type { ReactNode } from 'react'
 import { useState, useEffect } from 'react'
-import { Modal } from '../../components/ui/Modal'
 import cairNepalLogo from '../../assets/cair-nepal-logo.png'
-
-const navItems = [
-  { to: '/saferank_ai/', label: 'Overview' },
-  { to: '/leaderboard', label: 'Leaderboard' },
-  { to: '/arena', label: 'Arena' },
-  { to: '/methodology', label: 'Methodology' },
-  { to: '/changelog', label: 'Changelog' },
-]
 
 type Props = {
   children: ReactNode
@@ -63,61 +54,38 @@ function MoonIcon() {
 }
 
 export function AppShell({ children }: Props) {
-  const [isDownloadOpen, setIsDownloadOpen] = useState(false)
-  const [mobileNavOpen, setMobileNavOpen] = useState(false)
-  const location = useLocation()
   const [isDark, setIsDark] = useState(() => {
     if (typeof window === 'undefined') return false
-    const stored = localStorage.getItem('theme')
-    if (stored) return stored === 'dark'
-    return window.matchMedia('(prefers-color-scheme: dark)').matches
+    // Light by default; dark only if the visitor chose it with the toggle.
+    try {
+      return localStorage.getItem('theme') === 'dark'
+    } catch {
+      return false
+    }
   })
-
-  // Close mobile nav on route change
-  useEffect(() => {
-    setMobileNavOpen(false)
-  }, [location.pathname])
-
-  // Close mobile nav on Escape
-  useEffect(() => {
-    if (!mobileNavOpen) return
-    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setMobileNavOpen(false) }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  }, [mobileNavOpen])
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light')
-    localStorage.setItem('theme', isDark ? 'dark' : 'light')
+    try {
+      localStorage.setItem('theme', isDark ? 'dark' : 'light')
+    } catch {
+      /* storage unavailable */
+    }
   }, [isDark])
 
   return (
     <div className="shell-outer">
       <header className="site-header" role="banner">
         <div className="app-shell header-inner">
-          {/* Brand */}
-          <NavLink to="/saferank_ai/" className="brand-link" aria-label="SafeRank AI — home">
+          <Link to="/" className="brand-link" aria-label="SafeRank AI — home">
             <ShieldLogo />
             <div>
               <span className="brand-name">SafeRank AI</span>
-              <span className="brand-tagline">LLM Safety Leaderboard</span>
+              <span className="brand-tagline">A CAIR-Nepal research project</span>
             </div>
-          </NavLink>
+          </Link>
 
-          {/* Nav + actions */}
           <div className="header-right">
-            <nav className="main-nav" aria-label="Primary navigation">
-              {navItems.map((item) => (
-                <NavLink
-                  key={item.to}
-                  to={item.to}
-                  className={({ isActive }) => (isActive ? 'nav-link active' : 'nav-link')}
-                >
-                  {item.label}
-                </NavLink>
-              ))}
-            </nav>
-
             <div className="header-actions">
               <button
                 className="icon-button"
@@ -127,48 +95,9 @@ export function AppShell({ children }: Props) {
               >
                 {isDark ? <SunIcon /> : <MoonIcon />}
               </button>
-              <button
-                className="button button-ghost button-sm"
-                onClick={() => setIsDownloadOpen(true)}
-                title="Export report"
-              >
-                ↓ Report
-              </button>
-              <NavLink className="button button-primary button-sm" to="/submit">
-                Submit model
-              </NavLink>
-              {/* Hamburger — mobile only */}
-              <button
-                className="icon-button hamburger-btn"
-                onClick={() => setMobileNavOpen((o) => !o)}
-                aria-label={mobileNavOpen ? 'Close navigation' : 'Open navigation'}
-                aria-expanded={mobileNavOpen}
-              >
-                {mobileNavOpen ? '✕' : '☰'}
-              </button>
             </div>
           </div>
         </div>
-
-        {/* Mobile drawer */}
-        {mobileNavOpen && (
-          <nav className="mobile-nav" aria-label="Mobile navigation">
-            <div className="app-shell mobile-nav-inner">
-              {navItems.map((item) => (
-                <NavLink
-                  key={item.to}
-                  to={item.to}
-                  className={({ isActive }) => (isActive ? 'mobile-nav-link active' : 'mobile-nav-link')}
-                >
-                  {item.label}
-                </NavLink>
-              ))}
-              <NavLink className="mobile-nav-link mobile-nav-submit" to="/submit">
-                Submit model
-              </NavLink>
-            </div>
-          </nav>
-        )}
       </header>
 
       <main className="app-shell content" role="main">
@@ -185,44 +114,19 @@ export function AppShell({ children }: Props) {
               className="cair-logo-link"
               aria-label="CAIR-Nepal — visit website"
             >
-              <img
-                src={cairNepalLogo}
-                alt="CAIR-Nepal"
-                className="cair-logo"
-                loading="lazy"
-              />
+              <img src={cairNepalLogo} alt="CAIR-Nepal" className="cair-logo" loading="lazy" />
             </a>
             <p className="text-muted footer-copy">
-              SafeRank AI is a project by{' '}
-              <a
-                href="https://cair-nepal.org"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-link"
-              >
+              SafeRank AI is a research project by{' '}
+              <a href="https://cair-nepal.org" target="_blank" rel="noopener noreferrer" className="text-link">
                 CAIR-Nepal
               </a>
-              . Evaluation results are public and reproducible.
+              . More details coming soon.
             </p>
           </div>
-          <nav className="footer-nav" aria-label="Footer navigation">
-            <NavLink className="text-link" to="/methodology">Methodology</NavLink>
-            <NavLink className="text-link" to="/submit">Submit a model</NavLink>
-            <NavLink className="text-link" to="/changelog">Changelog</NavLink>
-          </nav>
+          <p className="text-muted footer-copy">© {new Date().getFullYear()} CAIR-Nepal</p>
         </div>
       </footer>
-
-      <Modal isOpen={isDownloadOpen} onClose={() => setIsDownloadOpen(false)} title="Export report">
-        <p className="text-muted">
-          Export is currently in preview mode. The final release will include a privacy-safe, versioned report
-          package in CSV and JSON formats.
-        </p>
-        <div className="inline-gap" style={{ marginTop: '16px' }}>
-          <button className="button button-secondary" disabled>Download CSV</button>
-          <button className="button button-secondary" disabled>Download JSON</button>
-        </div>
-      </Modal>
     </div>
   )
 }
