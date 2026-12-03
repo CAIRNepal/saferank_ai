@@ -14,6 +14,7 @@ make audit        # reports/audit/*: the eight audit questions, Gate G1, flow ta
 make overlap      # reports/audit/overlap_*: which cohort models also have capability/safety results (reads columns remotely)
 make meta         # meta/model_meta.csv draft, filled from model names only
 make test         # unit tests, synthetic end-to-end test, real-data regression test
+make h1           # H1: 2PL vs Rasch by held-out prediction (about 30 minutes)
 ```
 
 `make freeze` records the OpenEval revision it downloaded. To reproduce this audit exactly, use
@@ -35,6 +36,8 @@ make test         # unit tests, synthetic end-to-end test, real-data regression 
 | meta/ | model_meta.csv (draft) and its rules |
 | docs/ | Draft email to the OpenEval maintainers |
 | reports/ | PHASE1_REPORT.md (narrative), audit outputs (auto-generated) |
+| hypotheses/ | One folder per hypothesis: pre-registration, analysis, results, report. H1 done (hypotheses/h1/REPORT.md) |
+| src/saferank/irt.py | Rasch / 2PL / 3PL by marginal MAP with adaptive quadrature and binomial cells |
 | data/ | Not committed except MANIFEST.json and BBQ_PIN.txt. data/derived holds the coded responses (rebuilt by make audit) |
 
 ## Rules

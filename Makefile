@@ -1,6 +1,6 @@
 # Phase 1 pipeline. Run on a machine that can reach huggingface.co and github.com.
 PY ?= python3
-.PHONY: setup bbq freeze templates audit overlap meta test all
+.PHONY: setup bbq freeze templates audit overlap meta test all h1
 setup:
 	$(PY) -m pip install -r requirements.txt
 bbq:
@@ -18,3 +18,5 @@ meta:
 test: bbq
 	BBQ_DIR=data/external/BBQ $(PY) -m pytest -q tests
 all: bbq freeze templates audit overlap meta
+h1:
+	$(PY) hypotheses/h1/run_h1.py

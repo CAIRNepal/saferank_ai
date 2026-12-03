@@ -1,0 +1,19 @@
+# Hypotheses
+
+One folder per hypothesis from the plan deck (`SafeRank_Path_B_Plan.pptx`, slide 3). Each folder holds:
+
+- `PREREG.md`: the test, data, decision rule and analyses, written before any fit
+- `prereg_lock.txt`: SHA-256 and time of the lock
+- `run_*.py`: the analysis
+- `results/`: machine outputs
+- `REPORT.md`: the verdict, effect sizes and any deviations
+
+| | Hypothesis | Refuted if | Status |
+| --- | --- | --- | --- |
+| [H1](h1/REPORT.md) | 2PL predicts unseen answers better than Rasch | Rasch does just as well or better | **Supported** (Δ = +0.017 nats/response, 95% CI [0.015, 0.020]) |
+| H2 | Ambiguous and clear-context questions measure two different things | A one-factor model fits just as well | Not started |
+| H3 | The ambiguous-context bias score is more than general capability | It correlates above 0.8 with capability | Not started; capability source undecided (decisions.md #9) |
+| H4 | About 10% of the questions reproduce the full rankings | It takes more than 10% | Not started |
+| H5 | Fewer than 5% of questions show DIF between model groups | More than 5% show meaningful DIF | Not started; grouping must be restated (correction 19) |
+
+Shared IRT code lives in `src/saferank/irt.py` (tests: `tests/test_irt.py`).

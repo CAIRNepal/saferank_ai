@@ -1,0 +1,4 @@
+file: PREREG.md
+sha256: cdbb5996d5ad828f4aafb2cb7f669eac00bde2ce4d29e8c1c9952ad4e399aef9
+locked_at: 2026-12-03T04:58:56Z
+note: locked before any IRT model was fitted to BBQ data.
