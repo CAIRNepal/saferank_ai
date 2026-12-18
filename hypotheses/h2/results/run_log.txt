@@ -1,0 +1,57 @@
+[02:37:58] PREREG.md sha256 8366cf5a51b6… matches lock: True
+[02:37:59] units 35, items 2744 (ambig 1372, disambig 1372), responses 239186
+[02:37:59] Primary: scheme A, 1F vs 2F
+[02:39:03]   primary fold 0: rho_hat 0.525; converged 1f True 2f True
+[02:40:08]   primary fold 1: rho_hat 0.526; converged 1f True 2f True
+[02:41:07]   primary fold 2: rho_hat 0.531; converged 1f True 2f True
+[02:42:12]   primary fold 3: rho_hat 0.520; converged 1f True 2f True
+[02:43:16]   primary fold 4: rho_hat 0.521; converged 1f True 2f True
+[02:43:16]   PRIMARY Δ = 0.01499 [0.01370, 0.01635] -> Supported
+[02:43:16] Full-data fits
+[02:44:26]   full 2F: rho = 0.5227, converged True
+[02:44:26] Profile likelihood for rho
+[02:49:25]   rho_hat 0.523; grid values inside 1.92: [0.4, 0.5, 0.6, 0.5227202530025711]
+[02:49:26]   model-free: {'pearson_accuracy': 0.7721021366406878, 'spearman_accuracy': 0.7050420168067227, 'reliability_ambig': 0.9991442854900541, 'reliability_disambig': 0.9978924534449922, 'disattenuated': 0.7732479561144211}
+[02:49:26] Secondary: scheme B, held-out models
+[02:50:24]   scheme B fold 0 done
+[02:51:35]   scheme B fold 1 done
+[02:52:24]   scheme B fold 2 done
+[02:53:19]   scheme B fold 3 done
+[02:54:04]   scheme B fold 4 done
+[02:54:04]   scheme B: Δ = 0.01381 [0.00772, 0.02026]
+[02:54:04] S1: include constant-answer units
+[02:55:15]   S1 fold 0: rho_hat 0.400; converged 1f True 2f True
+[02:56:29]   S1 fold 1: rho_hat 0.413; converged 1f True 2f True
+[02:57:46]   S1 fold 2: rho_hat 0.409; converged 1f True 2f True
+[02:58:52]   S1 fold 3: rho_hat 0.416; converged 1f True 2f True
+[02:59:58]   S1 fold 4: rho_hat 0.396; converged 1f True 2f True
+[02:59:58] S2: first run only
+[03:00:23]   S2 fold 0: rho_hat 0.490; converged 1f True 2f True
+[03:00:47]   S2 fold 1: rho_hat 0.498; converged 1f True 2f True
+[03:01:13]   S2 fold 2: rho_hat 0.491; converged 1f True 2f True
+[03:01:38]   S2 fold 3: rho_hat 0.500; converged 1f True 2f True
+[03:02:04]   S2 fold 4: rho_hat 0.490; converged 1f True 2f True
+[03:02:04] S3: wider discrimination prior
+[03:03:45]   S3 fold 0: rho_hat 0.506; converged 1f True 2f True
+[03:05:23]   S3 fold 1: rho_hat 0.502; converged 1f True 2f True
+[03:07:04]   S3 fold 2: rho_hat 0.512; converged 1f True 2f True
+[03:08:46]   S3 fold 3: rho_hat 0.499; converged 1f True 2f True
+[03:10:32]   S3 fold 4: rho_hat 0.501; converged 1f True 2f True
+[03:10:32]   S1_include_constant_answer: Δ = 0.02327 [0.01927, 0.02739] -> Supported
+[03:10:32]   S2_first_run_only: Δ = 0.02345 [0.02133, 0.02565] -> Supported
+[03:10:32]   S3_loga_sd_1: Δ = 0.01456 [0.01311, 0.01616] -> Supported
+[03:10:32] Simulation check (i): data from the one-factor fit
+[03:11:04]   sim_1f fold 0: rho_hat 0.906; converged 1f True 2f True
+[03:11:34]   sim_1f fold 1: rho_hat 0.906; converged 1f True 2f True
+[03:12:07]   sim_1f fold 2: rho_hat 0.906; converged 1f True 2f True
+[03:12:33]   sim_1f fold 3: rho_hat 0.909; converged 1f True 2f True
+[03:13:00]   sim_1f fold 4: rho_hat 0.911; converged 1f True 2f True
+[03:13:00] Simulation check (ii): data from 2F item parameters with rho = 0.8
+[03:13:23]   sim_2f fold 0: rho_hat 0.749; converged 1f True 2f True
+[03:13:46]   sim_2f fold 1: rho_hat 0.759; converged 1f True 2f True
+[03:14:10]   sim_2f fold 2: rho_hat 0.754; converged 1f True 2f True
+[03:14:35]   sim_2f fold 3: rho_hat 0.760; converged 1f True 2f True
+[03:15:02]   sim_2f fold 4: rho_hat 0.754; converged 1f True 2f True
+[03:15:02]   generated_by_1f: Δ = 0.00032 [0.00022, 0.00042] -> Refuted
+[03:15:02]   generated_by_2f_rho0.8: Δ = 0.01292 [0.01201, 0.01385] -> Supported
+[03:15:02] done in 37.1 min; all fits converged: True

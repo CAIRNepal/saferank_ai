@@ -11,9 +11,9 @@ One folder per hypothesis from the plan deck (`SafeRank_Path_B_Plan.pptx`, slide
 | | Hypothesis | Refuted if | Status |
 | --- | --- | --- | --- |
 | [H1](h1/REPORT.md) | 2PL predicts unseen answers better than Rasch | Rasch does just as well or better | **Supported** (Δ = +0.017 nats/response, 95% CI [0.015, 0.020]) |
-| H2 | Ambiguous and clear-context questions measure two different things | A one-factor model fits just as well | Not started |
+| [H2](h2/REPORT.md) | Ambiguous and clear-context questions measure two different things | A one-factor model fits just as well | **Supported** (Δ = +0.015 nats/response, 95% CI [0.014, 0.016]; ability correlation ρ ≈ 0.52); exploratory |
 | H3 | The ambiguous-context bias score is more than general capability | It correlates above 0.8 with capability | Not started; capability source undecided (decisions.md #9) |
 | H4 | About 10% of the questions reproduce the full rankings | It takes more than 10% | Not started |
 | H5 | Fewer than 5% of questions show DIF between model groups | More than 5% show meaningful DIF | Not started; grouping must be restated (correction 19) |
 
-Shared IRT code lives in `src/saferank/irt.py` (tests: `tests/test_irt.py`).
+Shared IRT code lives in `src/saferank/irt.py` (tests: `tests/test_irt.py`); the two-factor model is `src/saferank/irt2d.py` (tests: `tests/test_irt2d.py`).

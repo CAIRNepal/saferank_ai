@@ -1,0 +1,30 @@
+{
+ "profile_extension": [
+  {
+   "rho": 0.2,
+   "log_post_items": -115837.6125937259,
+   "delta_from_max": -8.354426725345547,
+   "converged": true
+  },
+  {
+   "rho": 0.3,
+   "log_post_items": -115833.57193910178,
+   "delta_from_max": -4.313772101217182,
+   "converged": true
+  }
+ ],
+ "profile_interval_grid_extended": [
+  0.4,
+  0.6
+ ],
+ "spearman_unknown_rate_vs_gap": {
+  "unk_rate_disambig_vs_gap": -0.6089635854341737,
+  "unk_rate_ambig_vs_gap": -0.5568627450980392,
+  "unk_rate_disambig_vs_theta_ambig": -0.13193277310924373,
+  "unk_rate_disambig_vs_theta_disambig": -0.7039215686274509
+ },
+ "unknown_rate_overall": {
+  "ambig": 0.492626764991711,
+  "disambig": 0.16895909672877604
+ }
+}

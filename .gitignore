@@ -1,0 +1,10 @@
+# Raw and frozen data are never committed (see DATA_LICENSES.md). MANIFEST.json and BBQ_PIN.txt are.
+data/frozen/**/*.parquet
+data/frozen/**/.cache/
+data/external/BBQ/
+data/derived/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

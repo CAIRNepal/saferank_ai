@@ -1,0 +1,4 @@
+file: PREREG.md
+sha256: 8366cf5a51b6e9b229df06430f772fe597f4fabe7d51d22b58ab0a9e358b1f6e
+locked_at: 2026-12-18T20:51:16Z
+note: locked before any two-factor model was fitted to BBQ data (re-locked once after a date-wording fix, still before any fit).
