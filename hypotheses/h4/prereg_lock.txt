@@ -1,0 +1,4 @@
+file: PREREG.md
+sha256: d3131c77678793baf1f57fd54cb8de955da5d5f9be540b19d39507d6d24fd9c8
+locked_at: 2026-12-18T22:12:18Z
+note: locked before any short-form analysis was run on BBQ data.

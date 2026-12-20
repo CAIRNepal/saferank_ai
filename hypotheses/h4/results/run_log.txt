@@ -1,0 +1,23 @@
+[03:58:48] PREREG.md sha256 d3131c776787… matches lock: True
+[03:59:16] units 35, items 2744; full-data 2PL converged True
+[03:59:16] Primary: 75/25 x 20, max information + template-capped + 100 random draws + noise ceiling
+[04:01:58]   primary: 20 splits, 26 calibration / 9 held-out; non-converged fits 0
+[04:01:58]   PRIMARY mean Spearman at 10% = 0.959 [0.917, 0.992] -> Supported; smallest f >= 0.95: 0.1
+[04:01:58]   random at 10%: 0.985; capped: 0.957; ceiling {'mean': 0.9908333333333335, 'min': 0.9500000000000001, 'max': 1.0}
+[04:01:58]   picked at 10%: 0.93 ambiguous, 280 templates
+[04:01:58] Secondary: 50/50 x 200, max information
+[04:11:39]   primary: 200 splits, 18 calibration / 17 held-out; non-converged fits 0
+[04:11:39]   50/50: mean at 10% 0.964; smallest f >= 0.95: 0.1
+[04:11:39] Secondary: ambig items only
+[04:12:35]   ambig: 20 splits, 26 calibration / 9 held-out; non-converged fits 0
+[04:12:35]   ambig: mean at 10% 0.955; smallest f >= 0.95: 0.1
+[04:12:35] Secondary: disambig items only
+[04:13:00]   disambig: 20 splits, 26 calibration / 9 held-out; non-converged fits 0
+[04:13:00]   disambig: mean at 10% 0.967; smallest f >= 0.95: 0.05
+[04:13:00] S1: include constant-answer units (33 / 11)
+[04:14:50]   S1: 20 splits, 33 calibration / 11 held-out; non-converged fits 0
+[04:14:50]   S1: mean at 10% 0.930
+[04:14:50] Reference simulation: unidimensional 2PL data
+[04:15:35]   sim_1d: 20 splits, 26 calibration / 9 held-out; non-converged fits 0
+[04:15:35]   sim: mean at 10% 0.988; smallest f >= 0.95: 0.01
+[04:15:35] done in 16.8 min
