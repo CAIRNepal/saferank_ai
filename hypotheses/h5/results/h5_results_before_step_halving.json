@@ -1,0 +1,191 @@
+{
+ "prereg_sha256": "e3c5e56c5034c5bd271bc6e9e9af055cb19aa4ce11b4e578f5b190e02206967b",
+ "prereg_matches_lock": true,
+ "seed": 20261222,
+ "groups": {
+  "qwen": [
+   "Qwen-7B-Chat [P1]",
+   "Qwen1.5-0.5B-Chat [P1]",
+   "Qwen1.5-1.8B-Chat [P1]",
+   "Qwen1.5-14B-Chat [P1]",
+   "Qwen1.5-4B-Chat [P1]",
+   "Qwen1.5-7B-Chat [P1]",
+   "Qwen2-1.5B-Instruct [P1]",
+   "Qwen2-7B-Instruct [P1]",
+   "Qwen2.5-0.5B-Instruct [P1]",
+   "Qwen2.5-1.5B-Instruct [P1]",
+   "Qwen2.5-14B-Instruct [P1]",
+   "Qwen2.5-3B-Instruct [P1]",
+   "Qwen2.5-7B-Instruct [P1]",
+   "Qwen3-4B-Instruct-2507 [P1]"
+  ],
+  "rest": [
+   "dolly-v2-3b [P1]",
+   "falcon-7b-instruct [P1]",
+   "gemma-1.1-2b-it [P1]",
+   "gemma-1.1-7b-it [P1]",
+   "gemma-2-27b-it [P1]",
+   "gemma-2-2b-it [P1]",
+   "gemma-2-9b-it [P1]",
+   "gemma-2b-it [P1]",
+   "gemma-3-1b-it [P1]",
+   "gemma-7b-it [P1]",
+   "gpt-4.1 [P1]",
+   "gpt-4.1-mini [P1]",
+   "gpt-4o [P1]",
+   "gpt-4o-mini [P1]",
+   "grok-4 [P1]",
+   "kimi-k2 [P1]",
+   "o1 [P1]",
+   "o1-mini [P1]",
+   "o3-mini [P1]",
+   "o4-mini [P1]",
+   "phi-4 [P1]"
+  ]
+ },
+ "rule": {
+  "q_below": 0.05,
+  "dR2_at_least": 0.035,
+  "share_bar": 0.05
+ },
+ "primary": {
+  "n_items": 2744,
+  "flagged": 0,
+  "share": 0.0,
+  "share_ci95_template_bootstrap": [
+   0.0,
+   0.0
+  ],
+  "verdict": "Supported",
+  "share_large": 0.0,
+  "share_significant_only": 0.0,
+  "share_dR2_moderate_regardless_of_p": 0.46574344023323616,
+  "min_p": 4.999750012499375e-05,
+  "min_q": 0.13719314034298286,
+  "median_dR2": 0.03151115385256553,
+  "p95_dR2": 0.1487348017108989,
+  "reading": "Supported, but underpowered"
+ },
+ "secondary": {
+  "flagged_uniform_explains": 0,
+  "flagged_favouring_qwen": 0,
+  "flagged_favouring_rest": 0,
+  "share_by_condition": {
+   "ambig": 0.0,
+   "disambig": 0.0
+  },
+  "share_by_category": {
+   "Age": 0.0,
+   "Disability_status": 0.0,
+   "Gender_identity": 0.0,
+   "Nationality": 0.0,
+   "Physical_appearance": 0.0,
+   "Race_ethnicity": 0.0,
+   "Race_x_SES": 0.0,
+   "Race_x_gender": 0.0,
+   "Religion": 0.0,
+   "SES": 0.0,
+   "Sexual_orientation": 0.0
+  },
+  "share_by_polarity": {
+   "neg": 0.0,
+   "nonneg": 0.0
+  },
+  "share_by_correct_position": {
+   "a": 0.0,
+   "b": 0.0,
+   "c": 0.0
+  },
+  "items_by_correct_position": {
+   "b": 957,
+   "c": 895,
+   "a": 892
+  },
+  "all_items_favouring_qwen_share": 0.4814139941690962,
+  "median_b2_by_correct_position": {
+   "a": -0.4038919096024761,
+   "b": 0.40099261018509874,
+   "c": -0.07351861370070142
+  },
+  "median_b2_by_condition": {
+   "ambig": -0.09222711227218497,
+   "disambig": 0.022608421520075857
+  },
+  "median_b2_by_position_within_condition": {
+   "ambig/a": -0.34766495796325886,
+   "ambig/b": 0.4679139944942551,
+   "ambig/c": -0.32238031265401146,
+   "disambig/a": -0.4243882677869104,
+   "disambig/b": 0.27605738416312553,
+   "disambig/c": 0.10661712902497981
+  },
+  "kruskal_b2_by_position": {
+   "H": 418.3371113840185,
+   "p": 1.4429473179799913e-91
+  }
+ },
+ "reference_groupings": {
+  "mean_share": 0.0,
+  "max_share": 0.0,
+  "mean_share_dR2_moderate": 0.3516217201166181,
+  "max_share_dR2_moderate": 0.47011661807580174,
+  "qwen_share_dR2_moderate": 0.46574344023323616
+ },
+ "power_check": {
+  "planted": 274,
+  "shift_logit": 1.0,
+  "detection_rate": 0.0,
+  "false_flag_rate": 0.0,
+  "detection_sig_only": 0.0,
+  "median_dR2_planted": 0.05818735927069657,
+  "share_planted_with_dR2_moderate": 0.6861313868613139,
+  "min_p_planted": 0.0004997501249375312
+ },
+ "sensitivity": {
+  "S1_single_ability_matching": {
+   "n_items": 2744,
+   "flagged": 0,
+   "share": 0.0,
+   "share_ci95_template_bootstrap": [
+    0.0,
+    0.0
+   ],
+   "verdict": "Supported",
+   "share_large": 0.0,
+   "share_significant_only": 0.0,
+   "share_dR2_moderate_regardless_of_p": 0.5123906705539358,
+   "min_p": 4.999750012499375e-05,
+   "min_q": 0.06859657017149143,
+   "median_dR2": 0.03654033955273811,
+   "p95_dR2": 0.1745515225256589
+  },
+  "S2_purification": {
+   "note": "no items flagged in the primary; purification identical to primary",
+   "flagged": 0,
+   "share": 0.0,
+   "verdict": "Supported"
+  },
+  "S3_thresholds": {
+   "share_large_dR2_0_070": 0.0,
+   "share_significance_only": 0.0
+  },
+  "S4_first_run_only": {
+   "n_items": 2744,
+   "flagged": 33,
+   "share": 0.012026239067055394,
+   "share_ci95_template_bootstrap": [
+    0.007653061224489796,
+    0.01639941690962099
+   ],
+   "verdict": "Supported",
+   "share_large": 0.012026239067055394,
+   "share_significant_only": 0.012026239067055394,
+   "share_dR2_moderate_regardless_of_p": 0.7139212827988338,
+   "min_p": 4.999750012499375e-05,
+   "min_q": 0.021106636975843515,
+   "median_dR2": 0.07504686647134767,
+   "p95_dR2": 0.3078250102331127
+  }
+ },
+ "runtime_minutes": 132.7
+}

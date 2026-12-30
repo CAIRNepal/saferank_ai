@@ -35,6 +35,6 @@ See reports/PHASE1_REPORT.md for the evidence behind each one.
 - Calibration cohort = protocol P1 only: yes / no
 - Rule for the 2-3 repeated samples per cell: binomial (recommended) / first run / majority vote
 - Exclude the 9 constant-answer models from calibration (sensitivity with them in): yes / no
-- Replacement DIF groupings (open vs proprietary has only 9 proprietary models): release year / model family / other: ________
+- Replacement DIF groupings (open vs proprietary has only 9 proprietary models): release year / model family / other: **model family, Qwen (14) vs rest (21)**, chosen 22 Dec 2026 for H5; exploratory because both groups are under 20
 - Capability index source (OpenEval has only 23 qualifying cohort models, none proprietary): external source ________ / OpenEval-only
 - Send the email in docs/email_openeval_maintainers.md: yes / no (date sent: ______)

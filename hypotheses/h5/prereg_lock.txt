@@ -1,0 +1,4 @@
+file: PREREG.md
+sha256: e3c5e56c5034c5bd271bc6e9e9af055cb19aa4ce11b4e578f5b190e02206967b
+locked_at: 2026-12-22T03:24:19Z
+note: locked before any DIF analysis was run on BBQ data.

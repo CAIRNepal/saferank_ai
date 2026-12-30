@@ -1,0 +1,56 @@
+{
+ "resolution": {
+  "min_attainable_p_B20000": 4.999750012499375e-05,
+  "items_at_min_p": 1,
+  "items_needed_at_min_p_for_any_flag": 3,
+  "min_items_needed_B2000": 28,
+  "items_p_below_0_05": 309,
+  "expected_under_null": 137.20000000000002,
+  "items_p_below_0_001": 14,
+  "expected_under_null_0_001": 2.744,
+  "min_q": 0.13719314034298286
+ },
+ "position_effect": {
+  "n_perm": 5000,
+  "kruskal_H": 418.3371113840185,
+  "kruskal_H_null_median": 313.5988626466524,
+  "kruskal_H_null_p95": 1077.1968010968565,
+  "p_kruskal": 0.39732053589282146,
+  "median_b2_gap_b_minus_a": 0.8048845197875749,
+  "p_gap_two_sided": 0.01219756048790242
+ },
+ "effect_size_under_random_labels": {
+  "qwen_share_dR2_moderate": 0.46574344023323616,
+  "null_median": 0.34730320699708456,
+  "null_p95": 0.4752186588921283,
+  "p": 0.0613877224555089
+ },
+ "position_picks_mean_share": {
+  "qwen": {
+   "a": 0.24575177009579344,
+   "b": 0.3197209496043315,
+   "c": 0.4345272802998751
+  },
+  "rest": {
+   "a": 0.3100972942703032,
+   "b": 0.2704948311003389,
+   "c": 0.4194078746293578
+  }
+ },
+ "power_at_B20000": [
+  {
+   "shift_logit": 1.0,
+   "detection_rate": 0.010948905109489052,
+   "false_flag_rate": 0.0004048582995951417,
+   "planted_p_below_0_05": 0.35766423357664234,
+   "min_q": 0.034298285085745714
+  },
+  {
+   "shift_logit": 2.0,
+   "detection_rate": 0.4051094890510949,
+   "false_flag_rate": 0.002834008097165992,
+   "planted_p_below_0_05": 0.8357664233576643,
+   "min_q": 0.004730797942861477
+  }
+ ]
+}

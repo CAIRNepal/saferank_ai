@@ -1,0 +1,9 @@
+[15:04:44] PREREG.md sha256 e3c5e56c5034… matches lock: True
+[15:04:45] units 35: Qwen 14, rest 21; items 2744
+[15:04:45] Primary: condition-specific matching, 20,000 permutations
+[15:49:38]   primary: B=20000; flagged 0 (0.00%); min p 5e-05; items with dR2 >= 0.035: 1278; all converged True
+[15:49:38]   PRIMARY share 0.00% [0.0, 0.0] -> Supported
+[15:49:38]   secondary: {"flagged_favouring_qwen": 0, "flagged_favouring_rest": 0, "median_b2_by_correct_position": {"a": -0.4038919096024761, "b": 0.40099261018509885, "c": -0.07351861370070156}, "kruskal_b2_by_position": {"H": 418.3371113840185, "p": 1.4429473179799913e-91}}
+[15:49:38] Reference: 20 random 14-vs-21 groupings, 2000 permutations each
+[15:54:09]   ref0: B=2000; flagged 0 (0.00%); min p 0.0015; items with dR2 >= 0.035: 913; all converged True
+[15:59:16]   ref1: B=2000; flagged 0 (0.00%); min p 0.001; items with dR2 >= 0.035: 1002; all converged True

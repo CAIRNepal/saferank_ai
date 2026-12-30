@@ -1,0 +1,40 @@
+[20:03:23] PREREG.md sha256 e3c5e56c5034… matches lock: True
+[20:03:24] units 35: Qwen 14, rest 21; items 2744
+[20:03:24] Primary: condition-specific matching, 20,000 permutations
+[20:17:27]   primary: B=20000; flagged 0 (0.00%); min p 5e-05; items with dR2 >= 0.035: 1278; all converged True
+[20:17:27]   PRIMARY share 0.00% [0.0, 0.0] -> Supported
+[20:17:28]   secondary: {"flagged_favouring_qwen": 0, "flagged_favouring_rest": 0, "median_b2_by_correct_position": {"a": -0.4038919096024761, "b": 0.40099261018509874, "c": -0.07351861370070142}, "kruskal_b2_by_position": {"H": 418.3371113840185, "p": 1.4429473179799913e-91}}
+[20:17:28] Reference: 20 random 14-vs-21 groupings, 2000 permutations each
+[20:18:52]   ref0: B=2000; flagged 0 (0.00%); min p 0.0015; items with dR2 >= 0.035: 913; all converged True
+[20:20:16]   ref1: B=2000; flagged 0 (0.00%); min p 0.001; items with dR2 >= 0.035: 1002; all converged True
+[20:21:42]   ref2: B=2000; flagged 0 (0.00%); min p 0.0005; items with dR2 >= 0.035: 966; all converged True
+[20:23:07]   ref3: B=2000; flagged 0 (0.00%); min p 0.001; items with dR2 >= 0.035: 771; all converged True
+[20:24:34]   ref4: B=2000; flagged 0 (0.00%); min p 0.0025; items with dR2 >= 0.035: 856; all converged True
+[20:26:00]   ref5: B=2000; flagged 0 (0.00%); min p 0.0005; items with dR2 >= 0.035: 1055; all converged True
+[20:27:25]   ref6: B=2000; flagged 0 (0.00%); min p 0.001; items with dR2 >= 0.035: 838; all converged True
+[20:28:51]   ref7: B=2000; flagged 0 (0.00%); min p 0.0005; items with dR2 >= 0.035: 1290; all converged True
+[20:30:17]   ref8: B=2000; flagged 0 (0.00%); min p 0.001; items with dR2 >= 0.035: 1096; all converged True
+[20:31:43]   ref9: B=2000; flagged 0 (0.00%); min p 0.0005; items with dR2 >= 0.035: 976; all converged True
+[20:33:10]   ref10: B=2000; flagged 0 (0.00%); min p 0.0005; items with dR2 >= 0.035: 779; all converged True
+[20:34:35]   ref11: B=2000; flagged 0 (0.00%); min p 0.0005; items with dR2 >= 0.035: 848; all converged True
+[20:36:01]   ref12: B=2000; flagged 0 (0.00%); min p 0.0005; items with dR2 >= 0.035: 1020; all converged True
+[20:37:28]   ref13: B=2000; flagged 0 (0.00%); min p 0.0005; items with dR2 >= 0.035: 1030; all converged True
+[20:38:54]   ref14: B=2000; flagged 0 (0.00%); min p 0.0005; items with dR2 >= 0.035: 944; all converged True
+[20:40:20]   ref15: B=2000; flagged 0 (0.00%); min p 0.0005; items with dR2 >= 0.035: 1167; all converged True
+[20:41:45]   ref16: B=2000; flagged 0 (0.00%); min p 0.0005; items with dR2 >= 0.035: 1027; all converged True
+[20:43:11]   ref17: B=2000; flagged 0 (0.00%); min p 0.0005; items with dR2 >= 0.035: 970; all converged True
+[20:44:37]   ref18: B=2000; flagged 0 (0.00%); min p 0.001; items with dR2 >= 0.035: 856; all converged True
+[20:46:03]   ref19: B=2000; flagged 0 (0.00%); min p 0.001; items with dR2 >= 0.035: 968; all converged True
+[20:46:03] Power check: simulated data, 10% of items with a ±1 logit Qwen shift
+[20:47:28]   power: B=2000; flagged 0 (0.00%); min p 0.0005; items with dR2 >= 0.035: 794; all converged True
+[20:47:28]   power: detection 0.00%, false flags 0.00% -> reading: Supported, but underpowered
+[20:47:28] S1: single-ability matching
+[21:01:26]   S1: B=20000; flagged 0 (0.00%); min p 5e-05; items with dR2 >= 0.035: 1406; all converged True
+[21:01:26] S2: purification
+[21:01:26]   S2: nothing flagged, so purification changes nothing
+[21:01:26] S4: first run only
+[21:16:06]   S4: B=20000; flagged 33 (1.20%); min p 5e-05; items with dR2 >= 0.035: 1959; all converged True
+[21:16:06]   S1_single_ability_matching: share 0.00%
+[21:16:06]   S2_purification: share 0.00%
+[21:16:06]   S4_first_run_only: share 1.20%
+[21:16:06] done in 72.7 min
